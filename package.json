@@ -1,0 +1,12 @@
+{
+  "name": "my-ai-project",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "concurrently \"cd backend && ./venv/bin/uvicorn main:app --reload --port 8000\" \"cd frontend && npm run dev\"",
+    "install-all": "cd backend && python3 -m venv venv && ./venv/bin/pip install -r requirements.txt && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

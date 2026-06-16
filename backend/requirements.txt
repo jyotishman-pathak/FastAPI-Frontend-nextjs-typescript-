@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+numpy
+pandas
+joblib
+torch
+torchvision
+scikit-image
+scikit-learn
